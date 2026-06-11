@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Republicanos Café — Café panamenho artesanal. O sabor que transforma momentos em memórias." />
+  <meta name="keywords" content="café, republicanos café, café panamenho, frappuccino, chocolate quente, cafeteria artesanal" />
+  <meta property="og:title" content="Republicanos Café" />
+  <meta property="og:description" content="O sabor que transforma momentos em memórias." />
+  <meta property="og:type" content="website" />
+  <title>Republicanos Café — O sabor que transforma momentos em memórias</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header id="navbar">
+    <nav class="nav-inner">
+      <a href="#inicio" class="nav-logo">
+        <img src="logo.png" alt="Republicanos Café" class="nav-logo-img" />
+        <span class="nav-logo-text">Republicanos Café</span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#cardapio">Cardápio</a></li>
+        <li><a href="#historia">Nossa História</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+      <div class="hero-bg">
+        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=1800&q=85&auto=format&fit=crop" alt="Xícara de café artesanal" class="hero-img" />
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="hero-content reveal">
+        <span class="eyebrow">Bem-vindo</span>
+        <div class="hero-logo-wrap">
+          <img src="logo.png" alt="Republicanos Café logo" class="hero-logo-img" />
+        </div>
+        <h1 class="hero-title">Republicanos<br/>Café</h1>
+        <p class="hero-sub">O sabor que transforma momentos em memórias.</p>
+        <div class="hero-btns">
+          <a href="#cardapio" class="btn btn-primary">Conheça o Cardápio</a>
+          <a href="#historia" class="btn btn-ghost">Nossa História</a>
+        </div>
+      </div>
+      <a href="#panameno" class="scroll-hint" aria-label="Rolar para baixo">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 3v14M4 11l6 6 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </section>
+
+    <!-- CAFÉ PANAMENHO -->
+    <section class="feature-section" id="panameno">
+      <div class="feature-media">
+        <div class="parallax-wrap">
+          <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=1400&q=85&auto=format&fit=crop" alt="Grãos de café panamenho" class="parallax-img" />
+        </div>
+      </div>
+      <div class="feature-text reveal-left">
+        <span class="eyebrow gold">Origem Especial</span>
+        <h2>Café<br/>Panamenho</h2>
+        <p>Grãos selecionados das melhores regiões do Panamá, proporcionando aroma intenso e sabor inesquecível.</p>
+        <div class="btn-row">
+          <a href="#historia" class="btn btn-dark">Saiba Mais</a>
+          <a href="#cardapio" class="btn btn-outline-dark">Experimentar</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FRAPPUCCINOS -->
+    <section class="feature-section reverse bg-dark" id="frappuccino-section">
+      <div class="feature-media">
+        <div class="parallax-wrap">
+          <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=1400&q=85&auto=format&fit=crop" alt="Frappuccino artesanal" class="parallax-img" />
+        </div>
+      </div>
+      <div class="feature-text reveal-right light-text">
+        <span class="eyebrow gold">Refresque-se</span>
+        <h2>Frappuccinos<br/>Artesanais</h2>
+        <p>Bebidas geladas preparadas com ingredientes selecionados para refrescar o seu dia com sofisticação e sabor.</p>
+        <div class="btn-row">
+          <a href="#cardapio" class="btn btn-gold">Ver Sabores</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHOCOLATE QUENTE -->
+    <section class="feature-section">
+      <div class="feature-media">
+        <div class="parallax-wrap">
+          <img src="https://images.unsplash.com/photo-1542990253-0d0f5be5f0ed?w=1400&q=85&auto=format&fit=crop" alt="Chocolate quente cremoso" class="parallax-img" />
+        </div>
+      </div>
+      <div class="feature-text reveal-left">
+        <span class="eyebrow gold">Conforto em cada gole</span>
+        <h2>Chocolate<br/>Quente</h2>
+        <p>Cremoso, intenso e perfeito para momentos especiais. Uma experiência que aquece a alma.</p>
+        <div class="btn-row">
+          <a href="#cardapio" class="btn btn-dark">Conheça</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CARDÁPIO GRID -->
+    <section class="menu-section" id="cardapio">
+      <div class="section-header reveal">
+        <span class="eyebrow gold">Menu Completo</span>
+        <h2>Nosso Cardápio</h2>
+        <p class="section-lead">Cada item preparado com dedicação e ingredientes de qualidade superior.</p>
+      </div>
+
+      <div class="menu-grid">
+
+        <div class="menu-card reveal-up" style="--d:.05s">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=600&q=80&auto=format&fit=crop" alt="Frappuccino" loading="lazy"/>
+            <div class="card-overlay"></div>
+          </div>
+          <div class="menu-card-body">
+            <span class="card-tag">Bebidas</span>
+            <h3>Frappuccinos</h3>
+            <p>Cremosos e gelados, com combinações únicas de sabores artesanais.</p>
+          </div>
+        </div>
+
+        <div class="menu-card reveal-up" style="--d:.12s">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1542990253-0d0f5be5f0ed?w=600&q=80&auto=format&fit=crop" alt="Chocolate Quente" loading="lazy"/>
+            <div class="card-overlay"></div>
+          </div>
+          <div class="menu-card-body">
+            <span class="card-tag">Bebidas</span>
+            <h3>Chocolate Quente</h3>
+            <p>Intenso, cremoso e preparado com chocolate belga de primeira linha.</p>
+          </div>
+        </div>
+
+        <div class="menu-card reveal-up" style="--d:.19s">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600&q=80&auto=format&fit=crop" alt="Café Panamenho" loading="lazy"/>
+            <div class="card-overlay"></div>
+          </div>
+          <div class="menu-card-body">
+            <span class="card-tag">Bebidas</span>
+            <h3>Café Panamenho</h3>
+            <p>Grãos especiais do Panamá com notas florais e acidez equilibrada.</p>
+          </div>
+        </div>
+
+        <div class="menu-card reveal-up" style="--d:.26s">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=600&q=80&auto=format&fit=crop" alt="Pão de Queijo" loading="lazy"/>
+            <div class="card-overlay"></div>
+          </div>
+          <div class="menu-card-body">
+            <span class="card-tag">Salgados</span>
+            <h3>Pão de Queijo</h3>
+            <p>Quentinhos e crocantes por fora, macios e derretendo por dentro.</p>
+          </div>
+        </div>
+
+        <div class="menu-card reveal-up" style="--d:.33s">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600&q=80&auto=format&fit=crop" alt="Croissants" loading="lazy"/>
+            <div class="card-overlay"></div>
+          </div>
+          <div class="menu-card-body">
+            <span class="card-tag">Salgados</span>
+            <h3>Croissants Folhados</h3>
+            <p>Amanteigados, folhados e preparados diariamente pela manhã.</p>
+          </div>
+        </div>
+
+        <div class="menu-card reveal-up" style="--d:.40s">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=600&q=80&auto=format&fit=crop" alt="Bolo Caseiro" loading="lazy"/>
+            <div class="card-overlay"></div>
+          </div>
+          <div class="menu-card-body">
+            <span class="card-tag">Doces</span>
+            <h3>Fatias de Bolo Caseiro</h3>
+            <p>Receitas tradicionais com ingredientes frescos, sabor de avó.</p>
+          </div>
+        </div>
+
+        <div class="menu-card reveal-up" style="--d:.47s">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=600&q=80&auto=format&fit=crop" alt="Brownies" loading="lazy"/>
+            <div class="card-overlay"></div>
+          </div>
+          <div class="menu-card-body">
+            <span class="card-tag">Doces</span>
+            <h3>Brownies</h3>
+            <p>Densos, ricos em chocolate e levemente crocantes nas bordas.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- NOSSA HISTÓRIA -->
+    <section class="story-section" id="historia">
+      <div class="story-visual">
+        <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=1400&q=85&auto=format&fit=crop" alt="Ambiente do Republicanos Café" />
+        <div class="story-quote reveal">
+          <blockquote>"O café é o idioma universal do acolhimento."</blockquote>
+        </div>
+      </div>
+      <div class="story-body reveal-up">
+        <span class="eyebrow gold">Nossa Essência</span>
+        <h2>Inspirado pelo<br/>Panamá. Feito<br/>para todos.</h2>
+        <p>O Republicanos Café nasceu da paixão pelos cafés especiais e pelo desejo de criar um espaço acolhedor, elegante e memorável.</p>
+        <p>Cada grão é selecionado a dedo nas montanhas do Panamá — onde o microclima singular produz alguns dos cafés mais cobiçados do mundo. Aqui, esse tesouro é transformado em experiência.</p>
+        <div class="story-stats">
+          <div class="stat">
+            <span class="stat-num">100%</span>
+            <span class="stat-label">Grãos Artesanais</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">+50</span>
+            <span class="stat-label">Itens no Cardápio</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">∞</span>
+            <span class="stat-label">Memórias Criadas</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO / FOOTER -->
+    <footer id="contato">
+      <div class="footer-top reveal">
+        <div class="footer-brand">
+          <div class="footer-logo-wrap">
+            <img src="logo.png" alt="Republicanos Café" class="footer-logo-img" />
+            <span class="footer-logo">Republicanos Café</span>
+          </div>
+          <p>O sabor que transforma<br/>momentos em memórias.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Instagram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="#" aria-label="Facebook">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#" aria-label="WhatsApp">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Localização</h4>
+          <address>
+            Av. República, 1247<br/>
+            Centro — Palmas, TO<br/>
+            Brasil, 77001-000
+          </address>
+        </div>
+        <div class="footer-col">
+          <h4>Contato</h4>
+          <p><a href="tel:+5563900000000">(63) 9 0000-0000</a></p>
+          <p><a href="mailto:contato@republicanoscafe.com.br">contato@republicanoscafe.com.br</a></p>
+        </div>
+        <div class="footer-col">
+          <h4>Horário</h4>
+          <p>Segunda — Sexta<br/><strong>07:00 — 22:00</strong></p>
+          <p>Sábados<br/><strong>08:00 — 22:00</strong></p>
+          <p>Domingos<br/><strong>09:00 — 18:00</strong></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Republicanos Café. Todos os direitos reservados.</p>
+      </div>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
